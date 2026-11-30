@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jurassic Nightmare</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+</head>
+
+<body>
+  <!-- ÁUDIO DO SITE -->
+<audio id="somTerror" loop>
+    <source src="audio/terror.mp3" type="audio/mpeg">
+</audio>
+
+
+
+    <!-- EFEITOS DE TERROR -->
+
+    <div class="vinheta"></div>
+    <div class="neblina"></div>
+    <div class="glitch"></div>
+
+    <!-- SITE -->
+
+    <div class="site">
+
+        <!-- MENU -->
+
+        <header>
+
+            <div class="logo">
+                🦖
+            </div>
+
+            <nav>
+                <a href="#sobre">sobre</a>
+                <a href="#autores">autores</a>
+                <a href="#fotos">fotos</a>
+                <nav>
+    <a href="#sobre">sobre</a>
+    <a href="#autores">autores</a>
+    <a href="#fotos">fotos</a>
+
+    <button id="botaoSom" class="botao-som" title="Ligar ou desligar áudio">
+        🔇
+    </button>
+</nav>
+            </nav>
+
+        </header>
+
+
+        <!-- IMAGEM PRINCIPAL -->
+
+        <section class="capa">
+
+            <div class="capa-conteudo">
+
+                <p>UMA EXPERIÊNCIA DE TERROR</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- TÍTULO -->
+
+        <section class="titulo">
+
+            <h1 data-text="Jurassic Nightmare">
+                Jurassic Nightmare
+            </h1>
+
+        </section>
+
+        <!-- BOTÃO PLAY -->
+
+<section class="area-play">
+
+    <button class="btn-play" onclick="iniciarJogo()">
+        <span>▶</span>
+        JOGAR AGORA
+    </button>
+
+    <p>ENTRE NA FLORESTA... SE TIVER CORAGEM</p>
+
+</section>
+
+        <!-- CONTEÚDO PRINCIPAL -->
+
+        <main>
+
+            <!-- COLUNA ESQUERDA -->
+
+            <section class="coluna esquerda">
+
+                <!-- VÍDEO -->
+
+                <div class="bloco video">
+
+                    <button id="playTrailer">
+                        ▶
+                    </button>
+
+                    <p class="legenda">
+                        trailer / vídeo do jogo
+                    </p>
+
+                </div>
+
+
+                <!-- SINOPSE -->
+
+                <div class="bloco sinopse">
+
+                    <h2>sinopse da história</h2>
+
+                    <p>
+                        Após uma expedição científica dar errado,
+                        um grupo de sobreviventes fica preso em
+                        uma região isolada onde experiências
+                        genéticas deram origem a criaturas
+                        pré-históricas.
+                    </p>
+
+                    <p>
+                        Sem comunicação e sem saber em quem
+                        confiar, os jogadores precisam explorar
+                        a floresta, encontrar recursos e descobrir
+                        o que realmente aconteceu.
+                    </p>
+
+                </div>
+
+
+                <!-- CONTROLES -->
+
+                <div class="bloco controles">
+
+                    <h2>teclas que vão ser usadas</h2>
+
+                    <ul>
+
+                        <li><b>W A S D</b> - movimentar</li>
+
+                        <li><b>SHIFT</b> - correr</li>
+
+                        <li><b>ESPAÇO</b> - pular</li>
+
+                        <li><b>E</b> - interagir</li>
+
+                        <li><b>ESC</b> - menu</li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- FOTOS -->
+
+                <section id="fotos" class="bloco galeria">
+
+                    <h2>algumas fotos<br>do jogo</h2>
+
+                    <div class="fotos">
+
+                        <div class="foto">
+                            floresta
+                        </div>
+
+                        <div class="foto">
+                            criatura
+                        </div>
+
+                        <div class="foto">
+                            laboratório
+                        </div>
+
+                        <div class="foto">
+                            noite
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+
+            <!-- COLUNA DIREITA -->
+
+            <section class="coluna direita">
+
+                <!-- SOBRE O JOGO -->
+
+                <section id="sobre" class="bloco jogo">
+
+                    <div class="imagem-jogo">
+                        IMAGEM<br>DO JOGO
+                    </div>
+
+                    <h2>
+                        aqui escreve um pouco
+                        de como vai ser a
+                        <span>gameplay</span>
+                    </h2>
+
+                    <ul>
+
+                        <li>exploração</li>
+
+                        <li>sobrevivência</li>
+
+                        <li>dinossauros</li>
+
+                        <li>enigmas</li>
+
+                        <li>fuga</li>
+
+                    </ul>
+
+                </section>
+
+
+                <!-- CRIADORES -->
+
+                <section id="autores" class="bloco autores">
+
+                    <h2>criadores</h2>
+
+                    <div class="autor">
+
+                        <div class="avatar">
+                            👤
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Nome do Criador
+                            </strong>
+
+                            <p>
+                                Game Design / Level Design
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="autor">
+
+                        <div class="avatar">
+                            👤
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Nome do Criador
+                            </strong>
+
+                            <p>
+                                Programação / Arte
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- IDADE -->
+
+                <section class="bloco idade">
+
+                    <h2>
+                        classificação
+                    </h2>
+
+                    <div class="idade-numero">
+                        14+
+                    </div>
+
+                    <p>
+                        Recomendado para jogadores
+                        acima de 14 anos.
+                    </p>
+
+                </section>
+
+
+                <!-- COMENTÁRIOS -->
+
+                <section class="bloco comentarios">
+
+                    <h2>
+                        notas dos criadores
+                    </h2>
+
+                    <p>
+                        Este projeto foi desenvolvido
+                        como trabalho acadêmico de
+                        Game Design e Level Design.
+                    </p>
+
+                    <p>
+                        Nosso objetivo é criar uma experiência
+                        de terror baseada em exploração,
+                        suspense e sobrevivência.
+                    </p>
+
+                </section>
+
+            </section>
+
+        </main>
+
+
+        <!-- RODAPÉ -->
+
+        <footer>
+
+            <p>
+                JURASSIC NIGHTMARE
+            </p>
+
+            <span>
+                Projeto de Game Design • 2026
+            </span>
+
+        </footer>
+
+    </div>
+
+
+    <!-- JUMPSCARE -->
+
+    <div id="jumpscare">
+
+        <div class="monstro">
+            🦖
+        </div>
+
+        <p>
+            VOCÊ NÃO ESTÁ SOZINHO
+        </p>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

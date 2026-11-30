@@ -1,0 +1,5 @@
+ATENÇÃO: esta pasta contém uma página provisória de apresentação do projeto.
+Os arquivos originais do site Jurassic Nightmare (HTML, CSS, JavaScript, imagens e áudio)
+não estavam entre os arquivos disponíveis para montar este pacote.
+Quando os arquivos originais forem adicionados, substitua esta página e inclua os demais
+arquivos mantendo os nomes e caminhos usados pelo projeto original.
