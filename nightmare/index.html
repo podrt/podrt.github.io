@@ -1,0 +1,614 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nightmare: Endless Night</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Efeito de ruído -->
+    <div class="noise"></div>
+
+
+    <!-- MENU PRINCIPAL -->
+    <header>
+
+        <div class="logo">
+            NIGHTMARE
+            <span>ENDLESS NIGHT</span>
+        </div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#jogo">O Jogo</a>
+            <a href="#inimigos">Inimigos</a>
+            <a href="#bosses">Bosses</a>
+            <a href="#dificuldade">Dificuldade</a>
+            <a href="#sobre">Sobre</a>
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         INÍCIO
+    ========================== -->
+
+    <section id="inicio" class="hero">
+
+        <div class="hero-content">
+
+            <p class="warning">
+                ⚠ A NOITE NÃO VAI TERMINAR
+            </p>
+
+            <h1>
+                NIGHTMARE<br>
+                <span>ENDLESS NIGHT</span>
+            </h1>
+
+            <p>
+                Sobreviva à noite interminável.
+                Enfrente criaturas cada vez mais perigosas,
+                elimine seus inimigos e tente permanecer vivo.
+            </p>
+
+      <!--button-->      
+<button class="btn" onclick="iniciarJogo()">
+    JOGAR AGORA
+</button>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         O JOGO
+    ========================== -->
+
+    <section id="jogo" class="section">
+
+        <h2>O JOGO</h2>
+
+        <div class="linha"></div>
+
+        <p>
+            Nightmare: Endless Night é um jogo de terror e
+            sobrevivência onde o jogador precisa enfrentar
+            ondas de criaturas durante uma noite que parece
+            nunca terminar.
+        </p>
+
+        <p>
+            Você está sozinho e cercado por monstros.
+            Pegue sua arma, mire e elimine tudo que aparecer
+            antes que eles consigam alcançar você.
+        </p>
+
+        <p>
+            Quanto mais inimigos você derrotar, mais difícil
+            o jogo fica.
+        </p>
+
+
+        <div class="cards">
+
+            <div class="card">
+
+                <div class="imagem">
+                    🔫
+                </div>
+
+                <h3>COMBATE</h3>
+
+                <p>
+                    Mire com o mouse e atire para eliminar
+                    as criaturas que estão perseguindo você.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="imagem">
+                    💀
+                </div>
+
+                <h3>SOBREVIVÊNCIA</h3>
+
+                <p>
+                    Controle sua vida e tente sobreviver
+                    ao maior número possível de ondas.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="imagem">
+                    🩸
+                </div>
+
+                <h3>ABATES</h3>
+
+                <p>
+                    Cada inimigo eliminado aumenta sua
+                    pontuação e também pode tornar a noite
+                    ainda mais perigosa.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         INIMIGOS
+    ========================== -->
+
+    <section id="inimigos" class="section personagens">
+
+        <h2>INIMIGOS</h2>
+
+        <div class="linha"></div>
+
+        <p>
+            As criaturas aparecem pelas bordas do mapa
+            e começam imediatamente a perseguir o jogador.
+        </p>
+
+
+        <div class="cards">
+
+            <!-- CRIATURA -->
+
+            <div class="card">
+
+                <div class="imagem personagem-monstro">
+                    👹
+                </div>
+
+                <h3>A CRIATURA</h3>
+
+                <p>
+                    O inimigo básico. Não é o mais forte,
+                    mas aparece em grande quantidade.
+                </p>
+
+            </div>
+
+
+            <!-- CORREDOR -->
+
+            <div class="card">
+
+                <div class="imagem personagem-monstro">
+                    👺
+                </div>
+
+                <h3>O CORREDOR</h3>
+
+                <p>
+                    Uma criatura extremamente rápida.
+                    Ele pode alcançar o jogador rapidamente
+                    se não for eliminado.
+                </p>
+
+            </div>
+
+
+            <!-- BRUTO -->
+
+            <div class="card">
+
+                <div class="imagem personagem-monstro">
+                    👿
+                </div>
+
+                <h3>O BRUTO</h3>
+
+                <p>
+                    Grande, resistente e poderoso.
+                    Possui muita vida e causa muito mais dano.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         BOSSES
+    ========================== -->
+
+    <section id="bosses" class="section">
+
+        <h2>BOSSES</h2>
+
+        <div class="linha"></div>
+
+        <p>
+            A qualquer momento, uma ameaça muito maior pode
+            surgir durante a noite.
+        </p>
+
+        <div class="boss-box">
+
+            <div class="boss-icon">
+                ☠️
+            </div>
+
+            <h3>O BOSS</h3>
+
+            <p>
+                Bosses podem aparecer aleatoriamente
+                a partir da segunda onda.
+            </p>
+
+            <p>
+                Eles possuem uma enorme quantidade de vida,
+                causam muito dano e oferecem uma recompensa
+                muito maior quando derrotados.
+            </p>
+
+            <p>
+                Antes de aparecer, um aviso será mostrado
+                na tela.
+            </p>
+
+            <strong>
+                ⚠ PREPARE-SE PARA A NOITE ⚠
+            </strong>
+
+        </div>
+
+
+        <div class="cards">
+
+            <div class="card">
+
+                <div class="imagem">
+                    🔪
+                </div>
+
+                <h3>O CARNICEIRO</h3>
+
+                <p>
+                    Uma criatura brutal que transforma
+                    a perseguição em um verdadeiro pesadelo.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="imagem">
+                    👹
+                </div>
+
+                <h3>A ABERRAÇÃO</h3>
+
+                <p>
+                    Uma criatura deformada que possui
+                    uma enorme resistência.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="imagem">
+                    💀
+                </div>
+
+                <h3>O DEMÔNIO</h3>
+
+                <p>
+                    Uma das entidades mais perigosas
+                    que podem aparecer durante a noite.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         DIFICULDADE
+    ========================== -->
+
+    <section id="dificuldade" class="section dificuldade">
+
+        <h2>A NOITE FICA PIOR</h2>
+
+        <div class="linha"></div>
+
+        <p>
+            Em Nightmare: Endless Night, matar inimigos
+            não significa que você ficará mais seguro.
+        </p>
+
+        <p>
+            Quanto mais monstros você eliminar,
+            maior será a dificuldade.
+        </p>
+
+
+        <div class="cards">
+
+            <div class="card">
+
+                <div class="imagem">
+                    ⚡
+                </div>
+
+                <h3>MAIS VELOCIDADE</h3>
+
+                <p>
+                    Os inimigos ficam cada vez mais rápidos
+                    e difíceis de escapar.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="imagem">
+                    ❤️‍🔥
+                </div>
+
+                <h3>MAIS RESISTÊNCIA</h3>
+
+                <p>
+                    As criaturas passam a ter mais vida,
+                    exigindo mais tiros para serem derrotadas.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="imagem">
+                    ☠️
+                </div>
+
+                <h3>MAIS PERIGO</h3>
+
+                <p>
+                    O dano aumenta e novos inimigos
+                    podem aparecer em maior quantidade.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="progressao">
+
+            <h3>
+                🔥 PROGRESSÃO DA DIFICULDADE
+            </h3>
+
+            <p>
+                A cada 10 abates, o nível de dificuldade
+                aumenta.
+            </p>
+
+            <div class="niveles">
+
+                <span>1</span>
+                <span>2</span>
+                <span>3</span>
+                <span>4</span>
+                <span>5</span>
+                <span>...</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONTROLES
+    ========================== -->
+
+    <section class="section controles">
+
+        <h2>CONTROLES</h2>
+
+        <div class="linha"></div>
+
+
+        <div class="cards">
+
+            <div class="card">
+
+                <div class="imagem">
+                    ⌨️
+                </div>
+
+                <h3>MOVIMENTAÇÃO</h3>
+
+                <p>
+                    <b>W A S D</b><br>
+                    ou<br>
+                    <b>SETAS</b>
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="imagem">
+                    🖱️
+                </div>
+
+                <h3>MIRA</h3>
+
+                <p>
+                    Use o mouse para apontar
+                    sua arma.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="imagem">
+                    🔫
+                </div>
+
+                <h3>ATIRAR</h3>
+
+                <p>
+                    Clique e mantenha pressionado
+                    o botão do mouse para atirar.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SOBRE
+    ========================== -->
+
+    <section id="sobre" class="section sobre">
+
+        <h2>SOBRE O PROJETO</h2>
+
+        <div class="linha"></div>
+
+        <p>
+            Nightmare: Endless Night é um projeto de jogo
+            desenvolvido em HTML, CSS e JavaScript utilizando
+            Canvas.
+        </p>
+
+        <p>
+            O projeto foi criado com foco em combate,
+            sobrevivência, progressão de dificuldade,
+            inimigos com diferentes características
+            e encontros com Bosses.
+        </p>
+
+        <p>
+            O objetivo é sobreviver o maior tempo possível
+            enquanto a noite se torna cada vez mais perigosa.
+        </p>
+
+    </section>
+
+
+    <!-- =========================
+         RODAPÉ
+    ========================== -->
+
+    <footer>
+
+        <p>
+            NIGHTMARE: ENDLESS NIGHT © 2026
+        </p>
+
+        <p>
+            Projeto acadêmico
+        </p>
+
+    </footer>
+
+
+    <!-- =========================
+         JUMPSCARE
+    ========================== -->
+
+    <div id="jumpscare">
+
+        <div class="susto">
+            👹
+        </div>
+
+        <h2>
+            VOCÊ NÃO DEVERIA ESTAR AQUI
+        </h2>
+
+    </div>
+
+
+    <!-- MÚSICA -->
+
+    <audio id="musica" loop>
+    <source src="audio/Sombras Eternas.mp3" type="audio/mpeg">
+</audio>
+
+    <script>
+
+        const musica =
+            document.getElementById("musica");
+
+
+        function tocarMusica() {
+
+            musica.play().catch(
+                function() {
+                    console.log(
+                        "A reprodução precisa ser iniciada pelo usuário."
+                    );
+                }
+            );
+
+        }
+
+
+        function iniciarJogo() {
+
+            tocarMusica();
+
+            /*
+             * Quando o jogo estiver na mesma pasta,
+             * troque o caminho abaixo para:
+             *
+             * window.location.href = "jogo.html";
+             */
+
+            window.location.href =
+                "jogo.html";
+
+        }
+
+    </script>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
