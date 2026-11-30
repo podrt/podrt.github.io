@@ -1,0 +1,1262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050505;
+    color: #d4d4d4;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+/* FUNDO */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle at center,
+            transparent 20%,
+            rgba(0,0,0,.75) 100%
+        );
+
+    pointer-events: none;
+    z-index: 50;
+}
+
+/* NEBLINA */
+
+.efeito-neblina {
+    position: fixed;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(255,255,255,.025),
+            transparent 65%
+        );
+
+    animation: neblina 8s infinite alternate;
+
+    pointer-events: none;
+    z-index: 40;
+}
+
+@keyframes neblina {
+
+    from {
+        opacity: .3;
+        transform: scale(1);
+    }
+
+    to {
+        opacity: .7;
+        transform: scale(1.1);
+    }
+
+}
+
+/* HEADER */
+
+header {
+    position: sticky;
+    top: 0;
+
+    z-index: 100;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 7%;
+
+    background: rgba(3,3,3,.95);
+
+    border-bottom: 1px solid #252525;
+
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    color: #a60000;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #aaa;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition: .3s;
+}
+
+nav a:hover,
+nav a.ativo {
+    color: #d00000;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 90vh;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 10%;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            90deg,
+            #030303 0%,
+            rgba(3,3,3,.82) 40%,
+            rgba(3,3,3,.3) 100%
+        ),
+        url("https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=2000&q=85");
+
+    background-size: cover;
+
+    background-position: center;
+
+    animation: ambiente 12s infinite alternate;
+}
+
+@keyframes ambiente {
+
+    from {
+        background-position: center;
+    }
+
+    to {
+        background-position: 52% center;
+    }
+
+}
+
+.hero-conteudo {
+    position: relative;
+    z-index: 2;
+
+    max-width: 700px;
+}
+
+.categoria {
+    color: #a80000;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    color: white;
+
+    font-size: clamp(50px, 8vw, 100px);
+
+    line-height: .85;
+
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    display: block;
+
+    color: #9e0000;
+}
+
+.frase {
+    font-size: 19px;
+
+    color: #aaa;
+
+    font-style: italic;
+}
+
+.botao {
+    display: inline-block;
+
+    margin-top: 30px;
+
+    padding: 14px 28px;
+
+    background: #8d0000;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    border: 1px solid #bd0000;
+
+    transition: .3s;
+
+    box-shadow: 0 0 20px rgba(150,0,0,.2);
+}
+
+.botao:hover {
+    background: #c00000;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 0 30px rgba(180,0,0,.5);
+}
+
+/* OLHOS */
+
+.olhos {
+    position: absolute;
+
+    right: 15%;
+    top: 48%;
+
+    display: flex;
+
+    gap: 35px;
+
+    opacity: .4;
+
+    animation: olhos 5s infinite;
+}
+
+.olhos span {
+    width: 18px;
+    height: 8px;
+
+    background: #c00000;
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 20px #d00000;
+}
+
+@keyframes olhos {
+
+    0%, 40%, 100% {
+        opacity: 0;
+    }
+
+    45%, 60% {
+        opacity: .7;
+    }
+
+}
+
+/* CONTEÚDO */
+
+.conteudo,
+.pagina {
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 90px 25px;
+}
+
+h1 {
+    color: white;
+
+    font-size: clamp(42px, 6vw, 70px);
+
+    line-height: 1;
+
+    margin: 20px 0;
+}
+
+h2 {
+    color: white;
+
+    font-size: 30px;
+
+    margin: 70px 0 25px;
+
+    padding-left: 15px;
+
+    border-left: 4px solid #a00000;
+}
+
+h3 {
+    color: white;
+}
+
+p {
+    color: #aaa;
+
+    margin-bottom: 18px;
+}
+
+.subtitulo {
+    color: #888;
+
+    font-size: 18px;
+}
+
+/* DESTAQUE */
+
+.destaque {
+    margin: 50px 0;
+
+    padding: 35px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #160606,
+            #080808
+        );
+
+    border-left: 4px solid #a00000;
+
+    box-shadow:
+        inset 0 0 40px rgba(100,0,0,.15);
+}
+
+.destaque span {
+    color: #9e0000;
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+}
+
+.destaque p {
+    color: white;
+
+    font-size: 20px;
+
+    font-style: italic;
+
+    margin-top: 15px;
+}
+
+/* CARDS */
+
+.cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 20px;
+}
+
+.card {
+    padding: 30px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #151515,
+            #090909
+        );
+
+    border: 1px solid #292929;
+
+    transition: .4s;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+.card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 100px;
+    height: 100px;
+
+    background: #a00000;
+
+    filter: blur(70px);
+
+    opacity: 0;
+
+    right: -40px;
+    bottom: -40px;
+
+    transition: .4s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+
+    border-color: #780000;
+}
+
+.card:hover::after {
+    opacity: .3;
+}
+
+.icone {
+    font-size: 35px;
+
+    margin-bottom: 20px;
+}
+
+.card span {
+    color: #8e0000;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+}
+
+.numero {
+    color: #850000;
+
+    font-size: 35px;
+
+    font-weight: bold;
+}
+
+/* CRIATURA */
+
+.criatura {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    min-height: 450px;
+
+    background: #090909;
+
+    border: 1px solid #300000;
+
+    overflow: hidden;
+}
+
+.criatura-imagem {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    background:
+        radial-gradient(
+            circle,
+            #350000,
+            #050505 65%
+        );
+}
+
+.silhueta {
+    font-size: 160px;
+
+    filter:
+        grayscale(1)
+        brightness(.3)
+        drop-shadow(0 0 25px #a00000);
+
+    animation: monstro 4s infinite alternate;
+}
+
+@keyframes monstro {
+
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.06);
+    }
+
+}
+
+.criatura-info {
+    padding: 60px;
+}
+
+.criatura-info > span {
+    color: #a00000;
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+}
+
+.criatura-info h2 {
+    margin-top: 15px;
+    margin-left: 0;
+    padding-left: 0;
+    border: 0;
+}
+
+.status {
+    display: flex;
+
+    gap: 25px;
+
+    margin-top: 35px;
+}
+
+.status div {
+    display: flex;
+
+    flex-direction: column;
+}
+
+.status small {
+    color: #666;
+}
+
+.status strong {
+    color: #b00000;
+
+    letter-spacing: 2px;
+}
+
+/* SOBREVIVÊNCIA */
+
+.sobrevivencia {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
+
+    gap: 15px;
+}
+
+.sobrevivencia div {
+    padding: 20px;
+
+    background: #111;
+
+    border: 1px solid #272727;
+
+    transition: .3s;
+}
+
+.sobrevivencia div:hover {
+    border-color: #8d0000;
+
+    transform: translateX(5px);
+}
+
+/* MINI CARD */
+
+.mini-card {
+    background: #101010;
+
+    padding: 25px;
+
+    margin: 15px 0;
+
+    border-left: 3px solid #650000;
+}
+
+.mini-card strong {
+    color: white;
+}
+
+/* MAPA */
+
+.mapa {
+    margin-top: 50px;
+
+    padding: 45px 20px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #090909,
+            #040404
+        );
+
+    border: 1px solid #272727;
+
+    text-align: center;
+}
+
+.local {
+    width: min(330px, 90%);
+
+    margin: auto;
+
+    padding: 20px;
+
+    background: #141414;
+
+    border: 1px solid #555;
+
+    transition: .3s;
+}
+
+.local:hover {
+    transform: scale(1.03);
+
+    border-color: #a00000;
+
+    box-shadow:
+        0 0 25px rgba(130,0,0,.2);
+}
+
+.local span {
+    display: block;
+
+    color: #850000;
+
+    font-weight: bold;
+
+    font-size: 12px;
+}
+
+.local strong {
+    display: block;
+
+    color: white;
+
+    margin: 5px 0;
+}
+
+.local small {
+    color: #777;
+}
+
+.linha {
+    width: 2px;
+
+    height: 35px;
+
+    background: #650000;
+
+    margin: auto;
+}
+
+.duplo {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 25px;
+
+    max-width: 700px;
+
+    margin: 25px auto;
+}
+
+.alerta {
+    border-color: #780000;
+}
+
+.subsolo {
+    background: #160505;
+
+    border-color: #9d0000;
+}
+
+.laboratorio {
+    background: #210606;
+
+    border-color: #c00000;
+
+    box-shadow:
+        0 0 25px rgba(170,0,0,.15);
+}
+
+.final {
+    border-color: #276d27;
+}
+
+/* PROGRESSÃO */
+
+.progressao {
+    display: grid;
+
+    grid-template-columns:
+        repeat(6, 1fr);
+
+    gap: 10px;
+}
+
+.progressao div {
+    padding: 20px 10px;
+
+    text-align: center;
+
+    background: #111;
+
+    border: 1px solid #292929;
+}
+
+.progressao strong {
+    display: block;
+
+    color: #9b0000;
+
+    font-size: 25px;
+}
+
+.progressao span {
+    font-size: 12px;
+
+    color: #888;
+}
+
+/* PRÓXIMA */
+
+.proxima {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-top: 80px;
+
+    padding: 25px;
+
+    border-top: 1px solid #292929;
+}
+
+.proxima small {
+    color: #777;
+
+    letter-spacing: 2px;
+}
+
+.proxima h3 {
+    margin-top: 5px;
+}
+
+.proxima a {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    background: #800000;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 25px;
+
+    transition: .3s;
+}
+
+.proxima a:hover {
+    background: #c00000;
+
+    transform: translateX(5px);
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+
+    padding: 50px 20px;
+
+    background: #030303;
+
+    border-top: 1px solid #202020;
+}
+
+footer strong {
+    color: #850000;
+
+    letter-spacing: 2px;
+}
+
+footer p {
+    margin-top: 10px;
+
+    font-size: 12px;
+}
+
+/* CELULAR */
+
+@media(max-width: 700px) {
+
+    header {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .criatura {
+        grid-template-columns: 1fr;
+    }
+
+    .criatura-imagem {
+        min-height: 300px;
+    }
+
+    .criatura-info {
+        padding: 30px;
+    }
+
+    .duplo {
+        grid-template-columns: 1fr;
+    }
+
+    .progressao {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+/* =====================================
+   EFEITOS DE TERROR
+===================================== */
+
+/* VINHETA ESCURA */
+
+.horror-overlay {
+    position: fixed;
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 80;
+
+    box-shadow:
+        inset 0 0 180px rgba(0, 0, 0, 0.95),
+        inset 0 0 70px rgba(90, 0, 0, 0.18);
+
+    animation: breathing 7s infinite ease-in-out;
+}
+
+@keyframes breathing {
+
+    0%, 100% {
+        opacity: .65;
+    }
+
+    50% {
+        opacity: .9;
+    }
+
+}
+
+
+/* =====================================
+   GLITCH
+===================================== */
+
+.glitch-screen {
+
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 90;
+
+    opacity: 0;
+
+    background:
+        repeating-linear-gradient(
+            0deg,
+            transparent 0px,
+            transparent 3px,
+            rgba(255,255,255,.025) 4px
+        );
+
+}
+
+.glitch-screen.ativo {
+
+    animation: glitch 0.25s linear;
+
+}
+
+@keyframes glitch {
+
+    0% {
+        opacity: 0;
+        transform: translateX(0);
+    }
+
+    20% {
+        opacity: .8;
+        transform: translateX(-5px);
+    }
+
+    40% {
+        opacity: .3;
+        transform: translateX(6px);
+    }
+
+    60% {
+        opacity: .7;
+        transform: translateX(-3px);
+    }
+
+    80% {
+        opacity: .2;
+        transform: translateX(4px);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateX(0);
+    }
+
+}
+
+
+/* =====================================
+   TÍTULO GLITCH
+===================================== */
+
+.hero h1 {
+
+    animation:
+        titleFloat 5s infinite ease-in-out;
+
+}
+
+@keyframes titleFloat {
+
+    0%, 100% {
+        transform: translateX(0);
+    }
+
+    48% {
+        transform: translateX(0);
+    }
+
+    49% {
+        transform: translateX(-3px);
+    }
+
+    50% {
+        transform: translateX(3px);
+    }
+
+    51% {
+        transform: translateX(0);
+    }
+
+}
+
+
+/* =====================================
+   LUZ PISCANDO
+===================================== */
+
+.hero::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(255,255,255,.025);
+
+    pointer-events: none;
+
+    animation: luzPiscando 8s infinite;
+
+}
+
+@keyframes luzPiscando {
+
+    0%, 88%, 100% {
+        opacity: 0;
+    }
+
+    89% {
+        opacity: .8;
+    }
+
+    90% {
+        opacity: 0;
+    }
+
+    91% {
+        opacity: .5;
+    }
+
+    92% {
+        opacity: 0;
+    }
+
+}
+
+
+/* =====================================
+   NEBLINA
+===================================== */
+
+.efeito-neblina {
+
+    position: fixed;
+
+    width: 120%;
+    height: 120%;
+
+    left: -10%;
+    top: -10%;
+
+    pointer-events: none;
+
+    z-index: 35;
+
+    background:
+        radial-gradient(
+            ellipse,
+            rgba(255,255,255,.045),
+            transparent 60%
+        );
+
+    filter: blur(20px);
+
+    animation:
+        neblinaMovimento 15s infinite alternate ease-in-out;
+
+}
+
+@keyframes neblinaMovimento {
+
+    0% {
+        transform:
+            translateX(-30px)
+            translateY(10px)
+            scale(1);
+    }
+
+    100% {
+        transform:
+            translateX(40px)
+            translateY(-20px)
+            scale(1.12);
+    }
+
+}
+
+
+/* =====================================
+   SANGUE
+===================================== */
+
+.blood-drip {
+
+    position: fixed;
+
+    top: 0;
+    right: 8%;
+
+    width: 3px;
+    height: 0;
+
+    background: #650000;
+
+    z-index: 95;
+
+    pointer-events: none;
+
+    box-shadow:
+        0 0 8px rgba(120,0,0,.7);
+
+    animation: sangue 12s infinite;
+
+}
+
+.blood-drip::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: -5px;
+    left: -3px;
+
+    width: 9px;
+    height: 9px;
+
+    background: #650000;
+
+    border-radius: 50%;
+
+}
+
+@keyframes sangue {
+
+    0%, 65% {
+        height: 0;
+        opacity: 0;
+    }
+
+    70% {
+        height: 40px;
+        opacity: 1;
+    }
+
+    82% {
+        height: 150px;
+        opacity: .8;
+    }
+
+    90%, 100% {
+        height: 190px;
+        opacity: 0;
+    }
+
+}
+
+
+/* =====================================
+   CARDS COM EFEITO ASSUSTADOR
+===================================== */
+
+.card:hover {
+
+    animation: cardTremor .15s;
+
+}
+
+@keyframes cardTremor {
+
+    0% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-2px);
+    }
+
+    50% {
+        transform: translateX(2px);
+    }
+
+    75% {
+        transform: translateX(-1px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+
+}
+
+
+/* =====================================
+   JUMPSCARE
+===================================== */
+
+.jumpscare {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0,0,0,.96);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    pointer-events: none;
+
+    z-index: 200;
+
+}
+
+.monster-face {
+
+    font-size: 180px;
+
+    filter:
+        grayscale(1)
+        brightness(.5)
+        drop-shadow(0 0 30px #a00000);
+
+}
+
+.jumpscare.ativo {
+
+    visibility: visible;
+
+    animation: jumpscareEffect .7s;
+
+}
+
+@keyframes jumpscareEffect {
+
+    0% {
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    25% {
+        opacity: 0;
+    }
+
+    35% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVO
+===================================== */
+
+@media(max-width:700px) {
+
+    .monster-face {
+        font-size: 120px;
+    }
+
+}
